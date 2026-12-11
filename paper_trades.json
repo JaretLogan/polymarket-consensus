@@ -1,6 +1,6 @@
 {
   "starting_bankroll": 1000.0,
-  "cash": 785.2965555748556,
+  "cash": 811.7866218000212,
   "open_positions": [
     {
       "opened_at": "2026-07-22T15:09:36.175617+00:00",
@@ -39,24 +39,10 @@
       "outcome": "Yes",
       "end_date": "2026-10-25",
       "entry_price": 0.1385,
-      "last_price": 0.4845,
+      "last_price": 0.4095,
       "stake_usd": 20.0,
       "shares": 144.40433212996388,
       "trader_count_at_entry": 3
-    },
-    {
-      "opened_at": "2026-10-27T18:37:45.291035+00:00",
-      "condition_id": "0x7586a96520578acaaaa4ea84a2582f197f84255da1f3392a7aa300386c187b37",
-      "market_slug": "will-benjamin-netanyahu-be-the-next-prime-minister-of-israel",
-      "event_slug": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
-      "title": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
-      "outcome": "No",
-      "end_date": "2026-10-28",
-      "entry_price": 0.755,
-      "last_price": 0.9805,
-      "stake_usd": 20.0,
-      "shares": 26.490066225165563,
-      "trader_count_at_entry": 5
     }
   ],
   "closed_positions": [
@@ -8381,6 +8367,25 @@
       "payout": 0.0,
       "pnl": -20.0,
       "result": "loss"
+    },
+    {
+      "opened_at": "2026-10-27T18:37:45.291035+00:00",
+      "condition_id": "0x7586a96520578acaaaa4ea84a2582f197f84255da1f3392a7aa300386c187b37",
+      "market_slug": "will-benjamin-netanyahu-be-the-next-prime-minister-of-israel",
+      "event_slug": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
+      "title": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+      "outcome": "No",
+      "end_date": "2026-10-28",
+      "entry_price": 0.755,
+      "last_price": 1.0,
+      "stake_usd": 20.0,
+      "shares": 26.490066225165563,
+      "trader_count_at_entry": 5,
+      "closed_at": "2026-12-11T06:29:36.545864+00:00",
+      "exit_price": 1.0,
+      "payout": 26.49,
+      "pnl": 6.49,
+      "result": "win"
     }
   ],
   "equity_history": [
@@ -8975,6 +8980,10 @@
     {
       "date": "2026-12-10",
       "equity": 901.48
+    },
+    {
+      "date": "2026-12-11",
+      "equity": 891.17
     }
   ]
 }
