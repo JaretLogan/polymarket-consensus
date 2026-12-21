@@ -10,7 +10,7 @@
       "title": "Will Apyx launch a token by September 30, 2027?",
       "outcome": "Yes",
       "entry_price": 0.735,
-      "last_price": 0.452,
+      "last_price": 0.4715,
       "stake_usd": 20.0,
       "shares": 27.2108843537415,
       "bucket_at_entry": "65-80%",
@@ -55,7 +55,7 @@
       "title": "Surf FDV above $50M one day after launch?",
       "outcome": "Yes",
       "entry_price": 0.745,
-      "last_price": 0.61,
+      "last_price": 0.6,
       "stake_usd": 20.0,
       "shares": 26.845637583892618,
       "bucket_at_entry": "65-80%",
@@ -70,7 +70,7 @@
       "title": "Will Eurozone annual GDP growth in 2026 be between 0% and 1.0%?",
       "outcome": "Yes",
       "entry_price": 0.7095,
-      "last_price": 0.0555,
+      "last_price": 0.058,
       "stake_usd": 20.0,
       "shares": 28.188865398167724,
       "bucket_at_entry": "65-80%",
@@ -85,7 +85,7 @@
       "title": "Will the US federal government take a stake in The Boeing Company?",
       "outcome": "Yes",
       "entry_price": 0.065,
-      "last_price": 0.0065,
+      "last_price": 0.0045,
       "stake_usd": 20.0,
       "shares": 307.6923076923077,
       "bucket_at_entry": "5-10%",
@@ -205,7 +205,7 @@
       "title": "Will DeepSeek IPO by December 31, 2027?",
       "outcome": "No",
       "entry_price": 0.375,
-      "last_price": 0.172,
+      "last_price": 0.124,
       "stake_usd": 20.0,
       "shares": 53.333333333333336,
       "bucket_at_entry": "50-65%",
@@ -220,7 +220,7 @@
       "title": "Will Anduril's valuation hit (HIGH) $125B by December 31?",
       "outcome": "No",
       "entry_price": 0.49,
-      "last_price": 0.74,
+      "last_price": 0.835,
       "stake_usd": 20.0,
       "shares": 40.816326530612244,
       "bucket_at_entry": "50-65%",
@@ -235,7 +235,7 @@
       "title": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
       "outcome": "No",
       "entry_price": 0.41500000000000004,
-      "last_price": 0.415,
+      "last_price": 0.395,
       "stake_usd": 20.0,
       "shares": 48.192771084337345,
       "bucket_at_entry": "50-65%",
@@ -265,7 +265,7 @@
       "title": "Will BYD be removed from Chinese Military Companies list by June 30, 2027?",
       "outcome": "No",
       "entry_price": 0.945,
-      "last_price": 0.935,
+      "last_price": 0.94,
       "stake_usd": 20.0,
       "shares": 21.164021164021165,
       "bucket_at_entry": "5-10%",
@@ -1581,6 +1581,10 @@
     {
       "date": "2026-12-20",
       "equity": 1245.47
+    },
+    {
+      "date": "2026-12-21",
+      "equity": 1245.65
     }
   ]
 }
