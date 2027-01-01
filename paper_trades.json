@@ -39,7 +39,7 @@
       "outcome": "Yes",
       "end_date": "2026-10-25",
       "entry_price": 0.1385,
-      "last_price": 0.9725,
+      "last_price": 0.9595,
       "stake_usd": 20.0,
       "shares": 144.40433212996388,
       "trader_count_at_entry": 3
@@ -9068,6 +9068,10 @@
     {
       "date": "2026-12-31",
       "equity": 972.47
+    },
+    {
+      "date": "2027-01-01",
+      "equity": 970.59
     }
   ]
 }
